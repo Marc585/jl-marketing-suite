@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-04",
     "totalArticles": 393,
     "source": "Shopware Feed (auto-sync)",
     "feedUrl": "https://www.jeanlen.de/store-api/product-export/SWPERW1QSK80Z1DSAHHWCDIZRA/chatchamp.xml"
@@ -2134,17 +2134,6 @@
       "gtin": "4262500780813"
     },
     {
-      "sku": "2800609517",
-      "name": "Rillenvase, Dolomit, creme, 23 x 9 cm",
-      "category": "Home",
-      "subcategory": "",
-      "availability": "in stock",
-      "price": "9.99 EUR",
-      "salePrice": "6.99 EUR",
-      "url": "https://www.jeanlen.de/blumenvase-dolomit-creme",
-      "gtin": "4262401738715"
-    },
-    {
       "sku": "2800609537",
       "name": "Schmuckablage, Steingut, sand, 10 x 9,5 cm",
       "category": "Home",
@@ -4169,6 +4158,17 @@
       "gtin": "4262500784583"
     },
     {
+      "sku": "D000000271",
+      "name": "Jean Len Rosemary Ginger Lovestory Bundle",
+      "category": "Pflege",
+      "subcategory": "Sets",
+      "availability": "in stock",
+      "price": "44.46 EUR",
+      "salePrice": "39.99 EUR",
+      "url": "https://www.jeanlen.de/rosemary-ginger-discovery-bundle",
+      "gtin": ""
+    },
+    {
       "sku": "D000000240",
       "name": "Peony Dreams Set",
       "category": "Pflege",
@@ -4430,7 +4430,7 @@
       "price": "89.99 EUR",
       "salePrice": null,
       "url": "https://www.jeanlen.de/adventskalender-2026",
-      "gtin": "4262500788116"
+      "gtin": "4262500788109"
     },
     {
       "sku": "2800608205",
