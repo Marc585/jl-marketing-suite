@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07",
-    "totalArticles": 393,
+    "lastUpdated": "2026-12-08",
+    "totalArticles": 389,
     "source": "Shopware Feed (auto-sync)",
     "feedUrl": "https://www.jeanlen.de/store-api/product-export/SWPERW1QSK80Z1DSAHHWCDIZRA/chatchamp.xml"
   },
@@ -2277,28 +2277,6 @@
       "gtin": ""
     },
     {
-      "sku": "2925000154",
-      "name": "Kalendercover in Lederoptik DIN A5",
-      "category": "Home",
-      "subcategory": "Papeterie",
-      "availability": "in stock",
-      "price": "21.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/kalendercover-in-lederoptik-din-a5",
-      "gtin": "4262500784316"
-    },
-    {
-      "sku": "2925000257",
-      "name": "Veganes Notizbuch-Set mit Lederoptik-Cover, Journal  Notizheft",
-      "category": "Home",
-      "subcategory": "Papeterie",
-      "availability": "in stock",
-      "price": "14.95 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/notizbuch-set-pu-leder-cover-mit-zwei-notizheften",
-      "gtin": "4262500786532"
-    },
-    {
       "sku": "2925000103",
       "name": "Home Perfume Bergamot/Cedarwood INT, 500 ml",
       "category": "Home",
@@ -3311,17 +3289,6 @@
       "gtin": ""
     },
     {
-      "sku": "2800101071",
-      "name": "Sehr geile Handcreme Rosemary/Ginger Christmas",
-      "category": "Pflege",
-      "subcategory": "Hände",
-      "availability": "in stock",
-      "price": "3.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/handcreme-rosemary-ginger-christmas",
-      "gtin": "4262401737510"
-    },
-    {
       "sku": "2800101044",
       "name": "Silky  Rich Hand Treatment Cardamom/Tonka",
       "category": "Pflege",
@@ -3449,7 +3416,7 @@
       "subcategory": "Körper",
       "availability": "in stock",
       "price": "4.49 EUR",
-      "salePrice": null,
+      "salePrice": "3.49 EUR",
       "url": "https://www.jeanlen.de/Erfrischende-Bodylotion-Rosemary-Ginger-250ml/2800100539",
       "gtin": "4262401733772"
     },
@@ -3628,17 +3595,6 @@
       "salePrice": null,
       "url": "https://www.jeanlen.de/body-peeling-hafermilch-kokos",
       "gtin": "4262500781162"
-    },
-    {
-      "sku": "2800101428",
-      "name": "Duschpeeling Mango/Avocado, 200 ml",
-      "category": "Pflege",
-      "subcategory": "Körper",
-      "availability": "in stock",
-      "price": "4.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/koerpeeling-mango-avocado-mango-crush",
-      "gtin": "4262500781186"
     },
     {
       "sku": "2925000092",
