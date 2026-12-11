@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10",
-    "totalArticles": 389,
+    "lastUpdated": "2026-12-11",
+    "totalArticles": 388,
     "source": "Shopware Feed (auto-sync)",
     "feedUrl": "https://www.jeanlen.de/store-api/product-export/SWPERW1QSK80Z1DSAHHWCDIZRA/chatchamp.xml"
   },
@@ -865,7 +865,7 @@
       "availability": "in stock",
       "price": "7.99 EUR",
       "salePrice": null,
-      "url": "https://www.jeanlen.de/eau-de-toilette-rosemary-ginger",
+      "url": "https://www.jeanlen.de/eau-de-toilette-peony-lychee",
       "gtin": "4262401738432"
     },
     {
@@ -876,7 +876,7 @@
       "availability": "in stock",
       "price": "7.99 EUR",
       "salePrice": null,
-      "url": "https://www.jeanlen.de/eau-de-toilette-peony-lychee",
+      "url": "https://www.jeanlen.de/eau-de-toilette-rosemary-ginger",
       "gtin": "4262401738494"
     },
     {
@@ -3427,7 +3427,7 @@
       "subcategory": "Körper",
       "availability": "in stock",
       "price": "4.49 EUR",
-      "salePrice": null,
+      "salePrice": "3.49 EUR",
       "url": "https://www.jeanlen.de/body-milk-ceramide-complex-kokosoel",
       "gtin": "4262500780363"
     },
@@ -4409,17 +4409,6 @@
       "salePrice": "6.99 EUR",
       "url": "https://www.jeanlen.de/bodycare-set-mango-avocado-500ml",
       "gtin": ""
-    },
-    {
-      "sku": "2925000060",
-      "name": "Ohne Gedøns Journal, DIN A5",
-      "category": "Sonstiges",
-      "subcategory": "",
-      "availability": "in stock",
-      "price": "9.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/achtsamkeitsjournal-ohne-gedoens-journal",
-      "gtin": "4262500782657"
     },
     {
       "sku": "2925000161",
