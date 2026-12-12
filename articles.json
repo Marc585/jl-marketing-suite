@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11",
-    "totalArticles": 388,
+    "lastUpdated": "2026-12-12",
+    "totalArticles": 387,
     "source": "Shopware Feed (auto-sync)",
     "feedUrl": "https://www.jeanlen.de/store-api/product-export/SWPERW1QSK80Z1DSAHHWCDIZRA/chatchamp.xml"
   },
@@ -930,7 +930,7 @@
       "subcategory": "Körper",
       "availability": "in stock",
       "price": "3.99 EUR",
-      "salePrice": null,
+      "salePrice": "2.99 EUR",
       "url": "https://www.jeanlen.de/body-mist-pure-joy",
       "gtin": "4262500784347"
     },
@@ -3383,7 +3383,7 @@
       "subcategory": "Körper",
       "availability": "in stock",
       "price": "4.49 EUR",
-      "salePrice": null,
+      "salePrice": "2.99 EUR",
       "url": "https://www.jeanlen.de/body-lotion-mit-arganoel-feige",
       "gtin": "4262401735165"
     },
@@ -3922,7 +3922,7 @@
       "subcategory": "Körper",
       "availability": "in stock",
       "price": "7.99 EUR",
-      "salePrice": null,
+      "salePrice": "5.99 EUR",
       "url": "https://www.jeanlen.de/trockenoel-ultra-light-dry-oil",
       "gtin": "4262500784286"
     },
@@ -4420,17 +4420,6 @@
       "salePrice": null,
       "url": "https://www.jeanlen.de/haarklammer-rosa",
       "gtin": "4262500784446"
-    },
-    {
-      "sku": "2800609325",
-      "name": "Scented Candle Green Tea  Citrus no box, 195 g",
-      "category": "Sonstiges",
-      "subcategory": "",
-      "availability": "in stock",
-      "price": "8.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/Scented-Candle-Green-Tea-Citrus-no-box-195-g/2800609325",
-      "gtin": "4262401737145"
     },
     {
       "sku": "D000000223",
