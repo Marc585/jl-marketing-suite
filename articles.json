@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
-    "totalArticles": 387,
+    "lastUpdated": "2026-12-16",
+    "totalArticles": 386,
     "source": "Shopware Feed (auto-sync)",
     "feedUrl": "https://www.jeanlen.de/store-api/product-export/SWPERW1QSK80Z1DSAHHWCDIZRA/chatchamp.xml"
   },
@@ -974,7 +974,7 @@
       "subcategory": "Sets",
       "availability": "in stock",
       "price": "7.98 EUR",
-      "salePrice": "7.49 EUR",
+      "salePrice": "5.99 EUR",
       "url": "https://www.jeanlen.de/sweet-and-sunny-perfume-bundle-haarparfum-bodymist",
       "gtin": ""
     },
@@ -2123,15 +2123,15 @@
       "gtin": "4262500785634"
     },
     {
-      "sku": "2800609545",
+      "sku": "2800609524",
       "name": "Ordnungsbox Holz - elegante und stillvolle Aufbewahrung",
       "category": "Home",
       "subcategory": "",
       "availability": "in stock",
       "price": "12.99 EUR",
       "salePrice": null,
-      "url": "https://www.jeanlen.de/organizer-aus-holz-storage-akazie",
-      "gtin": "4262500780813"
+      "url": "https://www.jeanlen.de/ordnungsbox-holz-storage-akazie",
+      "gtin": "4262401739101"
     },
     {
       "sku": "2800609537",
@@ -3135,15 +3135,15 @@
       "gtin": "4262401739606"
     },
     {
-      "sku": "2800101043",
-      "name": "Hand Treatment Cedarwood/Bergamot INT, 75 ml",
+      "sku": "2925000454",
+      "name": "Hand Cream Cedarwood/Bergamot",
       "category": "Pflege",
       "subcategory": "Hände",
       "availability": "in stock",
-      "price": "6.99 EUR",
-      "salePrice": "4.49 EUR",
-      "url": "https://www.jeanlen.de/silky-and-rich-hand-treatment-bergamot-cedarwood",
-      "gtin": "4262401730726"
+      "price": "4.99 EUR",
+      "salePrice": null,
+      "url": "https://www.jeanlen.de/hand-cream-cedarwood-bergamot",
+      "gtin": "4262578631369"
     },
     {
       "sku": "2800101045",
@@ -4057,17 +4057,6 @@
       "salePrice": null,
       "url": "https://www.jeanlen.de/hand-soap-bergamot-cedarwood-nachfuellpack-500ml",
       "gtin": "4262401739163"
-    },
-    {
-      "sku": "2800109440",
-      "name": "Body Ceremony Giftbox Bergamot/Cedarwood INT",
-      "category": "Pflege",
-      "subcategory": "Sets",
-      "availability": "in stock",
-      "price": "18.99 EUR",
-      "salePrice": null,
-      "url": "https://www.jeanlen.de/geschenkset-body-ceremony-bergamot-cedarwood",
-      "gtin": "4262500781247"
     },
     {
       "sku": "D000000244",
